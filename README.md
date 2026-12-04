@@ -1,4 +1,4 @@
-<div align="center">
+w<div align="center">
 
 <a href="https://github.com/khemamrutha-hub">
   <img src="./hero.svg?v=1" alt="Hemamrutha K — Naruto-Inspired AI/ML Shinobi Developer Hero" width="100%" />
@@ -67,13 +67,13 @@ Hi! I'm **Hemamrutha K**, an **AI/ML Student & Developer** at **GSSSIETW, Mysuru
 
 ## 🏙️ 3D GitHub Contribution City
 
-> Automatically updated daily via GitHub Actions (`.github/workflows/profile-3d.yml`) using `yoshi389111/github-profile-3d-contrib`.
-
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg?v=1" alt="3D GitHub Contribution City — Hemamrutha K" width="100%" />
+  <img
+    src="./profile-3d-contrib/profile-night-rainbow.svg"
+    alt="3D GitHub Contribution City — Hemamrutha K"
+    width="100%"
+  />
 </div>
-
-*(Run the **GitHub-Profile-3D-Contrib** workflow once from the **Actions** tab after pushing to generate `profile-3d-contrib/profile-night-rainbow.svg`.)*
 
 ---
 
