@@ -68,11 +68,7 @@ Hi! I'm **Hemamrutha K**, an **AI/ML Student & Developer** at **GSSSIETW, Mysuru
 ## 🏙️ 3D GitHub Contribution City
 
 <div align="center">
-  <img
-    src="./profile-3d-contrib/profile-night-rainbow.svg"
-    alt="3D GitHub Contribution City — Hemamrutha K"
-    width="100%"
-  />
+  <img src="https://raw.githubusercontent.com/khemamrutha-hub/khemamrutha-hub/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution City"/>
 </div>
 
 ---
