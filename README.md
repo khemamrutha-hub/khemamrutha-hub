@@ -60,7 +60,7 @@ Hi! I'm **Hemamrutha K**, an **AI/ML Student & Developer** at **GSSSIETW, Mysuru
 | **02** | **GyanaDeepa** | Knowledge &amp; learning companion designed to illuminate concepts and assist students effectively. | `Python` • `AI/ML` • `Web Dev` | [khemamrutha-hub](https://github.com/khemamrutha-hub) |
 | **03** | **AI Voice Assistant** | Voice-driven assistant powered by speech recognition and AI automation for hands-free tasks. | `Python` • `Generative AI` • `Flask` | [khemamrutha-hub](https://github.com/khemamrutha-hub) |
 | **04** | **Sandalsure** | Smart verification &amp; discovery web solution crafted with clean, responsive UI workflows. | `HTML` • `CSS` • `JavaScript` | [khemamrutha-hub](https://github.com/khemamrutha-hub) |
-| **05** | **Womeandietplanner** | Personalized women's nutrition &amp; diet planning web app with clean daily meal structure. | `HTML` • `CSS` • `Web Dev` | [womendietplanner](https://github.com/khemamrutha-hub/womendietplanner) |
+| **05** | **Womeandietplanner** | Personalized women's nutrition &amp; diet planning web app with clean daily meal structure. | `HTML` • `CSS` • `Web Dev` | [womendietplanner](https://github.com/khemamrutha-hub/womendietplanner.git) |
 | **06** | **MyTripPlanner** | Smart itinerary and travel planner for organizing Mysuru &amp; day-trip adventures effortlessly. | `TypeScript` • `Web Dev` | [mysuru-trip-planner](https://github.com/khemamrutha-hub/mysuru-trip-planner) |
 
 ---
