@@ -1,4 +1,4 @@
-w<div align="center">
+<div align="center">
 
 <a href="https://github.com/khemamrutha-hub">
   <img src="./hero.svg?v=1" alt="Hemamrutha K — Naruto-Inspired AI/ML Shinobi Developer Hero" width="100%" />
